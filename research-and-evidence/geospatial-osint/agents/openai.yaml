@@ -1,4 +1,0 @@
-interface:
-  display_name: "Geospatial OSINT"
-  short_description: "Assess image location and time with privacy-aware evidence"
-  default_prompt: "Use $geospatial-osint to assess this artifact's location or time with hypotheses, evidence, and precision safeguards."

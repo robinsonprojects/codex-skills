@@ -1,6 +1,6 @@
 # Codex skills
 
-Choose from 50 skills for planning, design, teaching, research and software development. Each folder contains the instructions for one skill plus any templates, scripts, examples or other files it needs.
+Choose from 43 skills for planning, design, teaching, research and software development. Each folder contains the instructions for one skill plus any templates, scripts, examples or other files it needs.
 
 [Download the AI & Developer Resource Library (Excel)](https://raw.githubusercontent.com/robinsonprojects/codex-skills/main/resources/AI%20%26%20Developer%20Resource%20Library.xlsx) to browse 340 tools, tutorials, datasets and research sources across 11 categories. Inclusion does not imply endorsement or security review. Check each tool’s permissions, privacy practices and license before using it.
 
@@ -14,10 +14,10 @@ Use fictional or approved examples for initial tests. Keep private inputs, gener
 
 ## Choosing related skills
 
-- **Independent use.** Most skills work individually. The three security shortcuts require `security-scanner`. For the full `osint-router` workflow, include the corporate, document, domain, geospatial, network, people and social media research skills.
+- **Independent use.** Most skills work individually. The three security shortcuts require `security-scanner`.
 - **Local tools.** Check each skill for requirements. For the Python helpers, Python 3.11 or newer is a useful starting point. Some workflows need additional tools such as FFmpeg, Pillow, Ruby, Node.js or a browser. The guarded importer and Copilot ZIP builder require a separate trusted SkillSpector 2.13.6 installation.
 - **Host features.** Some tasks need web, image or delegation tools. Planning can proceed without workers. Luna execution requires an available Luna route. For file transfers, review the full preview, including hidden and ignored files, before applying changes.
-- **Scope.** The SEC filing skill retains the `chewy-sec-investigator` command for compatibility and accepts other issuers. The DTCC skill is specific to GameStop. Stageshow includes generic demo symbols. Supply permitted artwork when a real product identity matters.
+- **Scope.** Stageshow includes generic demo symbols. Supply permitted artwork when a real product identity matters.
 
 ## Directory
 
@@ -59,21 +59,14 @@ Use fictional or approved examples for initial tests. Keep private inputs, gener
 - [walkthrough-to-training](writing-teaching-and-publishing/walkthrough-to-training/SKILL.md) — Turn recorded demonstrations into illustrated job aids, track evidence and find missing screenshots.
 - [write-like-me](writing-teaching-and-publishing/write-like-me/SKILL.md) — Adapt a draft to the author’s voice using samples they choose to share.
 
-### Research and evidence (13)
+### Research and evidence (6)
 
-- [chewy-sec-investigator](research-and-evidence/chewy-sec-investigator/SKILL.md) — Compare SEC filings for Chewy or another selected issuer, with source citations.
 - [corporate-intelligence](research-and-evidence/corporate-intelligence/SKILL.md) — Trace companies, ownership, and business relationships.
-- [document-forensics](research-and-evidence/document-forensics/SKILL.md) — Inspect document properties and record provenance.
 - [domain-recon](research-and-evidence/domain-recon/SKILL.md) — Research domains and internet infrastructure using passive sources.
-- [geospatial-osint](research-and-evidence/geospatial-osint/SKILL.md) — Verify places and geographic claims using sourced observations.
-- [gme-dtcc-daily](research-and-evidence/gme-dtcc-daily/SKILL.md) — Review GameStop stock and warrant disclosures for a chosen date and time zone.
 - [network-analysis](research-and-evidence/network-analysis/SKILL.md) — Map relationships with source evidence for each connection.
 - [news-to-investment](research-and-evidence/news-to-investment/SKILL.md) — Trace a news event into investment research questions and compare evidence.
 - [ontology](research-and-evidence/ontology/SKILL.md) — Build and explore project knowledge graphs with evidence, revision history and conflict checks.
-- [osint-router](research-and-evidence/osint-router/SKILL.md) — Choose a public-source research workflow and define its scope.
-- [people-search](research-and-evidence/people-search/SKILL.md) — Corroborate public identity information with privacy safeguards.
 - [reddit-research](research-and-evidence/reddit-research/SKILL.md) — Research public Reddit discussions and collect historical posts and comments from Arctic Shift.
-- [social-media-analysis](research-and-evidence/social-media-analysis/SKILL.md) — Assess public posts, account activity, and sourcing.
 
 ### Code quality and security (8)
 

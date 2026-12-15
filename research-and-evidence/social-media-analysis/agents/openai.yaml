@@ -1,4 +1,0 @@
-interface:
-  display_name: "Social Media Analysis"
-  short_description: "Analyze public social activity without overstating attribution"
-  default_prompt: "Use $social-media-analysis to examine this public social-media question with evidence and alternative explanations."

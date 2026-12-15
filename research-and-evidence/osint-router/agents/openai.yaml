@@ -1,4 +1,0 @@
-interface:
-  display_name: "OSINT Router"
-  short_description: "Route lawful OSINT investigations to evidence-led workflows"
-  default_prompt: "Use $osint-router to plan and conduct this public-source investigation with citations, confidence, and privacy safeguards."

@@ -1,7 +1,0 @@
-interface:
-  display_name: "SEC Filing Investigator"
-  short_description: "Review local filings for a selected issuer"
-  default_prompt: "Use $chewy-sec-investigator to compare the original and amended filings for the issuer in this folder and cite the changes."
-
-policy:
-  allow_implicit_invocation: true

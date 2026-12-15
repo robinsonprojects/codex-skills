@@ -1,4 +1,0 @@
-interface:
-  display_name: "People Search"
-  short_description: "Correlate public identities with evidence and privacy safeguards"
-  default_prompt: "Use $people-search to investigate this public identity with corroboration, citations, and confidence labels."

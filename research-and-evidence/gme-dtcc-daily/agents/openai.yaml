@@ -1,4 +1,0 @@
-interface:
-  display_name: "GME DTCC Daily Review"
-  short_description: "Scan daily GME stock and warrant swap reports"
-  default_prompt: "Use $gme-dtcc-daily to review yesterday's DTCC SEC equities records for GME common-stock and warrant events."
