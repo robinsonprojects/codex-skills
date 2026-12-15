@@ -1,0 +1,4 @@
+interface:
+  display_name: "Corporate Intelligence"
+  short_description: "Research entities, ownership, and filings from primary sources"
+  default_prompt: "Use $corporate-intelligence to research this entity and return sourced, dated relationships and confidence."

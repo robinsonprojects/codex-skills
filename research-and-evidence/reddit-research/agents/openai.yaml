@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Research"
+  short_description: "Research Reddit and collect historical discussions"
+  default_prompt: "Use $reddit-research to find public Reddit discussions about my topic and summarize audience questions, workarounds, and disagreements with source links."

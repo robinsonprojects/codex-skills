@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create DESIGN.md"
+  short_description: "Capture project design conventions and tokens"
+  default_prompt: "Use $create-design-md to document this project's established design conventions and validate the document locally."

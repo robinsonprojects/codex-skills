@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ontology"
+  short_description: "Map project relationships and trace their evidence"
+  default_prompt: "Use $ontology to map this project, show supporting sources, and flag unresolved questions."

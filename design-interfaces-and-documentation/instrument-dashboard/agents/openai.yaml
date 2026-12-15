@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instrument Dashboard"
+  short_description: "Build distinctive interactive system exhibits"
+  default_prompt: "Use $instrument-dashboard to build a distinctive interactive dashboard for this project, choosing a subject-specific visual direction with a compelling system centerpiece, synchronized instruments, and meaningful controls."

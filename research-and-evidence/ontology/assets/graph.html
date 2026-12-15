@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Evidence map</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#192f35;font:15px/1.5 system-ui,sans-serif}
+header,nav,main{max-width:1550px;margin:auto;padding:0 4vw}header,nav,.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding-top:28px;padding-bottom:20px;justify-content:space-between}h1,h2,p{margin:0}h1{font:normal 37px Georgia}h2{font-size:19px;line-height:1.3}
+small,label,.sub{font-size:12px;color:#486268}b,small{display:block}button,input,select{font:inherit;color:inherit;border:1px solid #ccd5d3;border-radius:7px;padding:9px 12px;background:white;cursor:pointer}input{cursor:text;min-width:0;width:100%}
+button:hover,button.active{background:#d9eee8;border-color:#338574}button:focus-visible{outline:3px solid #167a91}
+nav{border-block:1px solid #d9dfdc;padding-block:12px;margin-bottom:18px}nav span{margin-left:auto}
+main{display:grid;grid-template-columns:220px minmax(0,1fr) 300px;gap:14px;padding-bottom:30px}
+section,aside{background:white;border:1px solid #dae2df;border-radius:12px;min-width:0;overflow:hidden}
+aside,.bar,article{padding:17px}aside,article{overflow-wrap:anywhere}#list,#details{max-height:65vh;overflow:auto}
+#list button,#details button{display:block;text-align:left;width:100%;margin:7px 0}#list button{border-color:transparent}
+#list button.active{color:#085e54}#canvas{position:relative;height:clamp(350px,62vh,730px);background:radial-gradient(#d9e1dd 1px,transparent 1px) 0 0/17px 17px,#fbfcfa}
+svg{width:100%;height:100%;position:absolute}#canvas button{position:absolute;transform:translate(-50%,-50%);width:29%;padding:9px 4px;box-shadow:0 3px 9px #143d4110}
+#canvas b,#canvas small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#canvas .center{background:#114f50;color:white;border:0}#canvas .center small{color:#d5ebe6}
+.bar{justify-content:space-between;border-bottom:1px solid #e4e9e6}.bar button{padding:4px 10px}
+.tag{font-size:11px;font-weight:650;letter-spacing:1.4px;color:#167165;text-transform:uppercase}
+.warn{color:#994217}article{padding:14px 0;border-top:1px solid #dce4df;margin-top:15px}p{margin:10px 0}blockquote{margin:12px 0;padding-left:12px;border-left:3px solid #99c8bb}#issues{padding:0 4vw;max-width:1550px;margin:0 auto 16px;overflow-wrap:anywhere}
+@media(max-width:1100px){main{grid-template-columns:190px 1fr}aside:last-child{grid-column:1/-1}#details{max-height:none}}
+@media(max-width:700px){#canvas{height:auto;aspect-ratio:1;min-height:310px}main{display:block;padding-inline:12px}aside,section{margin-bottom:10px}#list{max-height:125px}#canvas button{font-size:12px;padding:6px 2px}nav span{margin:0}}
+</style>
+<header><div><div class="tag">Project ontology</div><h1>Evidence map</h1></div><div id="counts"></div></header>
+<nav><label>Show links <select id="filter"><option value="supported">Supported</option><option value="all">All records</option></select></label><button id="issuesBtn">Review issues</button><span class="sub">Solid lines show supported claims · Dashed lines need review or were rejected</span></nav>
+<div id="issues" hidden></div>
+<main><aside><input id="search" type="search" aria-label="Search entities" placeholder="Find a name or alias"><div id="list"></div></aside>
+<section><div class="bar"><b id="title"></b><div><button id="prev" aria-label="Previous links">←</button> <span id="page"></span> <button id="next" aria-label="Next links">→</button></div></div><div id="canvas"></div><div class="bar sub">Select a neighbor to inspect the claim. Select a name in the list to change focus.</div></section>
+<aside><div id="details" aria-live="polite"></div></aside></main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id),d=JSON.parse($('data').textContent),E=new Map(d.entities.map(e=>[e.id,e])),R=d.relationships;
+const supported=r=>['verified','corroborated'].includes(r.status)&&r.review?.decision!=='declined';
+const name=id=>E.get(id).name;
+function add(parent,tag,text,cls=''){let x=document.createElement(tag);x.textContent=text;x.className=cls;parent.append(x);return x}
+function btn(p,label,sub,fn,cls=''){let b=add(p,'button','',cls);add(b,'b',label);add(b,'small',sub);b.title=label+' · '+sub;b.onclick=fn;return b}
+let focusId=(R.find(supported)||R[0])?.subject||d.entities[0].id, page=0;
+$('counts').textContent=E.size+' entities   ·   '+R.length+' claims   ·   '+R.filter(supported).length+' supported';
+for(let s of new Set(R.map(r=>r.status)))add($('filter'),'option',s);
+const issues=[...d.conflicts.map(c=>c.alias?'Ambiguous name: '+c.alias+' ('+c.ids.join(', ')+')':c.disputed?'Disputed: '+c.disputed:'Competing claims: '+c.competing.join(', ')),...d.gaps,...d.source_checks];
+$('issuesBtn').textContent='Review issues ('+issues.length+')';
+$('issuesBtn').onclick=()=>{$('issues').hidden=!$('issues').hidden};
+for(let i of issues.length?issues:['No issues flagged by automated checks.'])add($('issues'),'p',i,'warn');
+function list(){
+ let q=$('search').value.toLowerCase().trim(),l=$('list');l.replaceChildren();
+ for(let e of E.values())if([e.name,e.id,e.type,...e.aliases||[]].some(a=>a.toLowerCase().includes(q)))
+ btn(l,e.name,e.type+' · '+e.id,()=>go(e.id),focusId===e.id?'active':'');
+ if(!l.children.length)add(l,'p','No matching entities.')
+}
+function inspect(r){
+ let a=$('details');a.replaceChildren();
+ let key=(r.status?'relationships/':'entities/')+r.id+' — ';
+ for(let warning of d.source_checks)if(warning.startsWith(key))add(a,'p',warning.slice(key.length),'warn');
+ for(let c of d.conflicts)if(r.status&&c.competing?.includes(r.id))add(a,'p','Competing claims: '+c.competing.join(', '),'warn');
+ add(a,'div',r.status||r.type,'tag '+(r.status&&!supported(r)?'warn':''));
+ add(a,'h2',r.name||[name(r.subject),r.predicate,name(r.object)].join(' '));
+ add(a,'small',r.id+' · '+(r.scope||r.aliases?.join(', ')||'Entity'));
+ add(a,'p',r.definition||r.reason);
+ if(r.question)add(a,'p',r.question,'warn');
+ if(r.review)add(a,'p',r.review.decision+' · '+r.review.by+' · '+r.review.date+' · '+r.review.note);
+ if(r.status){let id=r.subject===focusId?r.object:r.subject;btn(a,'Explore '+name(id),E.get(id).type,()=>go(id))}
+ for(let e of r.evidence){let block=add(a,'article','');add(block,'div','Source evidence','tag');add(block,'blockquote',e.excerpt);add(block,'b',e.source);add(block,'small',e.locator+' · '+e.date+' · '+e.origin)}
+ a.scrollTop=0
+}
+function go(id){focusId=id;page=0;draw()}
+function draw(){
+ list();let v=$('filter').value,links=R.filter(r=>(r.subject===focusId||r.object===focusId)&&(v==='all'||(v==='supported'?supported(r):r.status===v)));
+ let pages=Math.max(1,Math.ceil(links.length/8)),c=$('canvas');c.replaceChildren();
+ $('page').textContent=(page+1)+' / '+pages;$('title').textContent=links.length+' linked claims';
+ $('prev').disabled=!page;$('next').disabled=page+1>=pages;
+ let svg=document.createElementNS('http://www.w3.org/2000/svg','svg');c.append(svg);
+ function node(x,y,id,label,fn,cls){let b=btn(c,name(id),label,fn,cls);b.style.left=x+'%';b.style.top=y+'%'}
+ let e=E.get(focusId);inspect(e);node(50,50,focusId,e.type,()=>inspect(e),'center');
+ let slice=links.slice(page*8,page*8+8);
+ slice.forEach((r,i)=>{
+ let points=[[50,12],[84,21],[84,50],[84,79],[50,88],[16,79],[16,50],[16,21]];
+ let [x,y]=points[Math.floor(i*8/slice.length)],out=r.subject===focusId;
+ let line=document.createElementNS(svg.namespaceURI,'line');
+ for(let [k,z] of Object.entries({x1:50,y1:50,x2:x,y2:y}))line.setAttribute(k,z+'%');
+ line.setAttribute('stroke',supported(r)?'#51948b':'#be794e');line.setAttribute('stroke-width',2);if(!supported(r))line.setAttribute('stroke-dasharray','6 4');svg.append(line);
+ node(x,y,out?r.object:r.subject,(out?'→ ':'← ')+r.predicate,()=>inspect(r),supported(r)?'':'warn')
+ });
+ if(!slice.length)add(c,'div','No links in this view.','bar sub')
+}
+$('prev').onclick=()=>{page--;draw()};$('next').onclick=()=>{page++;draw()};$('filter').onchange=()=>go(focusId);$('search').oninput=list;draw()
+</script></html>

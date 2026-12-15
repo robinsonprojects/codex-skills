@@ -1,0 +1,6 @@
+interface:
+  display_name: "Negative Space"
+  short_description: "Recognize when space or silence is doing useful work"
+  default_prompt: "Use $negative-space to decide whether this piece needs anything else."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Scanner"
+  short_description: "Route quick scans, targeted reviews, and full audits"
+  default_prompt: "Use $security-scanner to select and run the appropriate security assessment with explicit coverage and residual risk."

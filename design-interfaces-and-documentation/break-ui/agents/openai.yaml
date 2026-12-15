@@ -1,0 +1,4 @@
+interface:
+  display_name: "Break UI"
+  short_description: "Stress-test interfaces with realistic edge-case data"
+  default_prompt: "Use $break-ui to test this screen with realistic difficult data and fix the clear UI defects."

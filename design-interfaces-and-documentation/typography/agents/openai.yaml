@@ -1,0 +1,4 @@
+interface:
+  display_name: "Typography"
+  short_description: "Shape how text reads, feels, and guides the eye"
+  default_prompt: "Use $typography to review how the type in this design reads, feels, and guides the eye."

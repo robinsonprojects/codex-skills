@@ -1,0 +1,4 @@
+interface:
+  display_name: "SkillSpector Local Scan"
+  short_description: "Scan local agent skills with SkillSpector static analysis"
+  default_prompt: "Use $skillspector-local-scan to review a local skill directory without installing it and report findings."

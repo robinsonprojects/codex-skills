@@ -1,0 +1,4 @@
+interface:
+  display_name: "write like me"
+  short_description: "Adapt the author’s voice to the audience and medium."
+  default_prompt: "Use $write-like-me to draft this in my voice for the intended audience."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Redbubble Dog Art Pipeline"
+  short_description: "Prepare dog artwork and draft product listings"
+  default_prompt: "Use $redbubble-dog-art-pipeline to prepare a transparent dog design and draft the listing locally."

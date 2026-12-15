@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recommend"
+  short_description: "Generate targeted builder prompts from ideas"
+  default_prompt: "Use $recommend to turn my app, workflow, or software idea into a targeted copy/paste builder prompt."

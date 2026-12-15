@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Project Handoff"
+  short_description: "Prepare a project continuation brief for Claude"
+  default_prompt: "Use $claude-project-handoff to prepare a continuation brief for this project."

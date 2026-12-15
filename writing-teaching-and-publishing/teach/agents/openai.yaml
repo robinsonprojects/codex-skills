@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teach"
+  short_description: "Build durable learning through short, stateful lessons"
+  default_prompt: "Use $teach to help me learn this topic through a mission-led lesson and practice loop."

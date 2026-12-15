@@ -1,0 +1,4 @@
+interface:
+  display_name: "Checkpoint"
+  short_description: "Save a decision or review a requested activity window"
+  default_prompt: "Use $checkpoint to save this decision to my private context folder using only this conversation."

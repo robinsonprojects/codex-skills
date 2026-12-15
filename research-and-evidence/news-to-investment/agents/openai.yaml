@@ -1,0 +1,4 @@
+interface:
+  display_name: "News-to-Investment Opportunity Analysis"
+  short_description: "Find overlooked investments behind the news"
+  default_prompt: "Use $news-to-investment to trace how a news event could affect demand and compare the evidence for potential investments."

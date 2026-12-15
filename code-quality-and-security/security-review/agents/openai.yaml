@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Review"
+  short_description: "Manually review security-sensitive files and flows"
+  default_prompt: "Use $security-review to manually assess these files or findings with explicit coverage."

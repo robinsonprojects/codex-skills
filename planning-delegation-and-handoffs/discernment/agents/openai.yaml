@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discernment"
+  short_description: "Spot a better approach or a question worth reframing"
+  default_prompt: "Use $discernment to look at my approach and tell me if there’s a better way to reach the goal."

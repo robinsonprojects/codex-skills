@@ -1,0 +1,4 @@
+interface:
+  display_name: "Redbubble Quality Audit"
+  short_description: "Check product placement, crops and saved mockups"
+  default_prompt: "Use $redbubble-quality-audit to check my Redbubble listings for cropping, centering, scale, and product suitability."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Infographic"
+  short_description: "Create infographic images or requested prompts"
+  default_prompt: "Use $infographic to create a helpful infographic about my topic."

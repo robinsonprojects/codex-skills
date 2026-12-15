@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Recon"
+  short_description: "Perform passive domain and infrastructure research"
+  default_prompt: "Use $domain-recon to perform passive, lawful research on this domain with a dated evidence inventory."

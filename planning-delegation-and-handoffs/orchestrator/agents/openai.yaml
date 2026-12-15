@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orchestrator"
+  short_description: "Plan phases and coordinate models through completion"
+  default_prompt: "Use $orchestrator to create a phased master plan with models and reasoning levels, then execute and verify the plan using the appropriate workers."

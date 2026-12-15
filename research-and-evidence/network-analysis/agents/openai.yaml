@@ -1,0 +1,4 @@
+interface:
+  display_name: "Network Analysis"
+  short_description: "Build evidence-backed relationship graphs"
+  default_prompt: "Use $network-analysis to map these entities with sourced edges, confidence, and bias limitations."

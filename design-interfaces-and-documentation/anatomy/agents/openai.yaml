@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anatomy"
+  short_description: "Build interactive isometric machines that explain ideas"
+  default_prompt: "Use $anatomy to explain how a token bucket rate limiter works as an interactive isometric machine."

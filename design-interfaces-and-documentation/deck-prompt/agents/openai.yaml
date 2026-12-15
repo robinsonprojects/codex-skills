@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deck Prompt"
+  short_description: "Create Deck Engine deck-prompt.md files"
+  default_prompt: "Use $deck-prompt to create a deck-prompt.md file for this project."

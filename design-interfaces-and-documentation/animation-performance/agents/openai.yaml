@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animation Performance"
+  short_description: "Diagnose animation stutter with measured evidence"
+  default_prompt: "Use $animation-performance to diagnose this choppy interaction and fix the supported causes."

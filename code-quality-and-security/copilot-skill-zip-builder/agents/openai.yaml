@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copilot Skill ZIP Builder"
+  short_description: "Build, scan, and file Copilot Agent Builder skills"
+  default_prompt: "Use $copilot-skill-zip-builder to build a local package and review the scan before any filing."

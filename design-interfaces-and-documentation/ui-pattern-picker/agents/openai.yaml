@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Pattern Picker"
+  short_description: "Pick the right UI pattern for a user task"
+  default_prompt: "Use $ui-pattern-picker to recommend an interface for this user task and give me a short build brief."

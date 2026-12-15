@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Full Audit"
+  short_description: "Run a complete scoped security release audit"
+  default_prompt: "Use $security-full-audit to scan and manually review every declared in-scope first-party file."

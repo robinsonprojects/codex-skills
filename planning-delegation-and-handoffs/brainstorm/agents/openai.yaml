@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brainstorm"
+  short_description: "Find a fresh angle on a problem and a practical way to test it"
+  default_prompt: "Use $brainstorm to find a fresh angle on what we're discussing, or surprise me if we're starting fresh."

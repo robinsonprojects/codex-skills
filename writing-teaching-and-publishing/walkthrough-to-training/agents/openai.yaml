@@ -1,0 +1,4 @@
+interface:
+  display_name: "Walkthrough to Training"
+  short_description: "Turn recorded demos into illustrated workplace guides"
+  default_prompt: "Use $walkthrough-to-training to turn this recording into a practical guide with real screenshots, verified results and a private frame index."

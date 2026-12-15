@@ -1,0 +1,6 @@
+interface:
+  display_name: "Agent Routing"
+  short_description: "Choose when to stay, delegate, or fork project work"
+  default_prompt: "Use $agent-routing to choose and carry out the most useful workflow for this task, preserving the context each worker needs."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI SDK Integration"
+  short_description: "Choose and integrate UI SDK where it fits"
+  default_prompt: "Use $ui-sdk-integration to evaluate and integrate the smallest useful UI SDK control for this app."

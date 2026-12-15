@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Scan"
+  short_description: "Run a fast automated security scan"
+  default_prompt: "Use $security-scan to run a quick automated scan and triage the findings."

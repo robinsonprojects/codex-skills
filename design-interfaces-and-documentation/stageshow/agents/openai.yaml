@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stageshow"
+  short_description: "Build polished product illustrations and animated demos"
+  default_prompt: "Use $stageshow to create an animated product walkthrough with a clear result."

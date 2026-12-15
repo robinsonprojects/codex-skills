@@ -1,0 +1,4 @@
+interface:
+  display_name: "Handoff"
+  short_description: "Preview a complete project copy to a chosen folder"
+  default_prompt: "Use $handoff to preview a project transfer to the specified destination and flag conflicts before copying."

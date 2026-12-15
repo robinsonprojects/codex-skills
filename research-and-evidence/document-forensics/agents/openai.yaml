@@ -1,0 +1,4 @@
+interface:
+  display_name: "Document Forensics"
+  short_description: "Examine document provenance and authenticity non-destructively"
+  default_prompt: "Use $document-forensics to preserve and examine this document with reproducible methods and confidence."

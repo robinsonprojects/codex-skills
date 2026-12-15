@@ -1,0 +1,4 @@
+interface:
+  display_name: "Development Safety Audit"
+  short_description: "Audit repo and developer setup for accidental harm"
+  default_prompt: "Use $dev-safety-audit to audit this repo and my development setup, rank the fixes by blast radius, and wait for approval before editing."

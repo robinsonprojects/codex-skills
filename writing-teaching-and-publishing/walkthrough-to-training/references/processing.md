@@ -1,0 +1,17 @@
+# Local media processing
+
+Use existing transcripts and indexes to locate moments when useful. Confirm them against the recording. For offline work, keep the media local. The helper handles local video files and CleanShot directories containing files/video.mov. For other layouts inspect the package read-only, locate the movie and any separate audio, and verify alignment. Use an explicit source list. Treat supplied recordings as potentially confidential.
+
+The commands run from the installed skill folder. Substitute absolute paths. Use a fresh review folder per recording, outside the reader deliverable. The helper needs Python 3.9+ and ffprobe. Sampling and capture also need FFmpeg and Pillow. Optional offline transcription uses NumPy, pywhispercpp and an existing trusted whisper.cpp model. Check the available environment before installing anything. The utility has no downloader, account access, publishing step or automatic privacy approval.
+
+~~~sh
+python3 scripts/recording.py prepare "/local/Demo.cleanshotvideo" "/local/review/demo" --every 12
+python3 scripts/recording.py capture "/local/review/demo" meeting-options 2:15 --app "Outlook Calendar" --stage result --topic "Find a meeting time" --shows "Three time cards, first option selected"
+python3 scripts/recording.py index "/local/review/demo" --out "/local/review/Frame-Index.md"
+~~~
+
+- **Prepare.** Omit the interval to inventory only. A sheet has up to 12 timestamped thumbnails. The interval is in seconds. Inspect full-size frames around transitions and fleeting UI. A contact sheet provides navigation, not complete visual coverage.
+- **Transcribe.** Add `--model "/local/models/model.bin" --language en` to prepare for offline timestamped narration. Use a suitable language and model. With multiple audio streams select the narration using `--stream N` and the absolute stream index reported by the utility. For a silent clip, use visual evidence. If transcription is unavailable, reuse authorized captions or flag the gap and continue the visual work. Never silently upload recordings. Review names, negations, numbers and product terms against the audio. Check for lost words at ten-minute chunk boundaries.
+- **Capture.** Use seconds, MM:SS.s or HH:MM:SS.s. Add `--crop X Y WIDTH HEIGHT` in displayed pixels from the upper left. Stages are entry, request, progress, result, revision, check and limit. Use a distinct key for each candidate. The helper writes a PNG and a JSON record. Watch for cropped menus, transient animations and private details. Keep descriptions free of identifying information.
+- **Index.** Pass one or more prepared directories and a new output filename. Each folder holds source.json and one JSON per captured frame. Keep unrelated JSON elsewhere. The Markdown file contains local paths. Inspect the images and update the privacy field in the individual records with the review outcome. Track final edited assets and lesson placement in the project index. Rebuild the working index to a new filename after changes. The helper never promotes a frame to a public asset.
+- **Recovery.** The helper refuses to overwrite work. A failed run may leave useful partial results. Inspect those before retrying with a new folder. For changed source media, prepare a new review even if its duration and dimensions match. If a clip uses a separate voice track or edited timeline, align it manually before relying on timestamps.

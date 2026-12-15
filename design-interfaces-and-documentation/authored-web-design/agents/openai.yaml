@@ -1,0 +1,4 @@
+interface:
+  display_name: "Authored Web Design"
+  short_description: "Design distinctive, credible complete websites"
+  default_prompt: "Use $authored-web-design to design, redesign, or comprehensively review this complete website."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Luna Delegate"
+  short_description: "Plan, delegate to Luna, and independently review"
+  default_prompt: "Use $luna-delegate to plan a phased implementation and verify Luna support before dispatching any requested work."
