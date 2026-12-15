@@ -1,6 +1,6 @@
 # Codex skills
 
-Choose from 43 skills for planning, design, teaching, research and software development. Each folder contains the instructions for one skill plus any templates, scripts, examples or other files it needs.
+Choose from skills for planning, design, teaching, research and software development. Each folder contains the instructions for one skill plus any templates, scripts, examples or other files it needs.
 
 [Download the AI & Developer Resource Library (Excel)](https://raw.githubusercontent.com/robinsonprojects/codex-skills/main/resources/AI%20%26%20Developer%20Resource%20Library.xlsx) to browse 340 tools, tutorials, datasets and research sources across 11 categories. Inclusion does not imply endorsement or security review. Check each tool’s permissions, privacy practices and license before using it.
 
