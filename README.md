@@ -21,7 +21,7 @@ Use fictional or approved examples for initial tests. Keep private inputs, gener
 
 ## Directory
 
-### Planning, delegation and handoffs (10)
+### Planning, delegation and handoffs (11)
 
 - [agent-routing](planning-delegation-and-handoffs/agent-routing/SKILL.md) — Choose an agent and execution environment for a task.
 - [brainstorm](planning-delegation-and-handoffs/brainstorm/SKILL.md) — Develop ideas in conversation and choose a practical experiment.
@@ -32,6 +32,7 @@ Use fictional or approved examples for initial tests. Keep private inputs, gener
 - [luna-delegate](planning-delegation-and-handoffs/luna-delegate/SKILL.md) — Plan Luna-specific work and delegate it on hosts with compatible workers.
 - [orchestrator](planning-delegation-and-handoffs/orchestrator/SKILL.md) — Plan phased work, resume [local workflows](planning-delegation-and-handoffs/orchestrator/references/workflows.md) and independently review results. Orchestrator 2.0 includes a skill development example.
 - [recommend](planning-delegation-and-handoffs/recommend/SKILL.md) — Turn a software idea into a prompt for a builder.
+- [skill-discovery](planning-delegation-and-handoffs/skill-discovery/SKILL.md) — Identify recurring work worth turning into a skill and check for simpler alternatives.
 - [task-integrity](planning-delegation-and-handoffs/task-integrity/SKILL.md) — Track the original request, evidence and completion checks through handoffs.
 
 ### Design, interfaces and documentation (14)

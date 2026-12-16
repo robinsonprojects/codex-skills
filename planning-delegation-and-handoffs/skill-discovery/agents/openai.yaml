@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Discovery"
+  short_description: "Spot recurring project work worth turning into a skill"
+  default_prompt: "Use $skill-discovery to review this work for reusable skills and recommend the smallest worthwhile improvement."
