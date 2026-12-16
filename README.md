@@ -68,7 +68,7 @@ Use fictional or approved examples for initial tests. Keep private inputs, gener
 - [ontology](research-and-evidence/ontology/SKILL.md) — Build and explore project knowledge graphs with evidence, revision history and conflict checks.
 - [reddit-research](research-and-evidence/reddit-research/SKILL.md) — Research public Reddit discussions and collect historical posts and comments from Arctic Shift.
 
-### Code quality and security (8)
+### Code quality and security (9)
 
 - [complexity-optimizer](code-quality-and-security/complexity-optimizer/SKILL.md) — Find and assess opportunities to reduce computational complexity.
 - [copilot-skill-zip-builder](code-quality-and-security/copilot-skill-zip-builder/SKILL.md) — Package and scan an Agent Builder skill ZIP for optional local filing.
@@ -77,6 +77,7 @@ Use fictional or approved examples for initial tests. Keep private inputs, gener
 - [security-review](code-quality-and-security/security-review/SKILL.md) — Select a targeted manual security review.
 - [security-scan](code-quality-and-security/security-scan/SKILL.md) — Select a quick automated security scan.
 - [security-scanner](code-quality-and-security/security-scanner/SKILL.md) — Run and triage local security scans and source reviews.
+- [skill-drift-review](code-quality-and-security/skill-drift-review/SKILL.md) — Review a skill sync preview for installed edits at risk and proposed removals.
 - [skillspector-local-scan](code-quality-and-security/skillspector-local-scan/SKILL.md) — Statically inspect skill bundles and gate third-party installation.
 
 ## License and credits

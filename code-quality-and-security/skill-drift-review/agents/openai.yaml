@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Drift Review"
+  short_description: "Review portfolio changes before syncing skills"
+  default_prompt: "Use $skill-drift-review to interpret this portfolio preview and identify edits at risk."
