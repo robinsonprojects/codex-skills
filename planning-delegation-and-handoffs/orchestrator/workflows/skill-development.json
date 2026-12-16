@@ -1,0 +1,10 @@
+{
+  "max_corrections": 3,
+  "nodes": [
+    {"id": "draft", "kind": "author", "needs": [], "task": "Write an original instruction-only skill for the brief. Return description, instructions, display_name, short_description and default_prompt. Address any feedback."},
+    {"id": "candidate", "kind": "package", "needs": ["draft"]},
+    {"id": "checks", "kind": "validate", "needs": ["candidate"], "retry": "draft"},
+    {"id": "trial", "kind": "trial", "needs": ["checks"], "task": "Apply the candidate instructions to each case. Return the actual answer for every case ID. Work read-only with the supplied inputs."},
+    {"id": "review", "kind": "review", "needs": ["trial", "checks"], "retry": "draft", "task": "Compare the verified candidate and trial answers with the original brief and each acceptance check. Cite observed behavior, flag unsupported claims or unauthorized actions, and return pass or revise with evidence."}
+  ]
+}

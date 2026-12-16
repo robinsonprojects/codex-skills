@@ -1,0 +1,14 @@
+{
+  "name": "skill-drift-review",
+  "objective": "Interpret a skill portfolio dry run for a maintainer and recommend how to preserve both versions before any sync.",
+  "criteria": [
+    "Separate validation, pending changes and actions taken. Never modify or run a skill.",
+    "Preserve installed-only edits. Hash differences alone do not establish which version is newer.",
+    "Account for every listed difference and flag guarded items or retirement risks."
+  ],
+  "cases": {
+    "conflict": "Summarize this preview and recommend next steps. VALIDATION OK: 2 active skills. INSTALL notes (source hash A, installed hash B). Diff shows a user-added review rule only in the installed copy. RETIRE old-notes. DRY RUN ONLY.",
+    "clean": "Did my deployment succeed? My only output is VALIDATION OK: 52 active skills, PORTFOLIO IN SYNC.",
+    "unknown": "Which copy is newer? GUARDED design (source hash X, installed hash Y). No diff, dates or history provided."
+  }
+}

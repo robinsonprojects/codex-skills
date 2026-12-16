@@ -2,13 +2,13 @@
 
 Use a supervisor when a coherent group of workers will need repeated technical review, dependency management, or corrective prompts while the coordinator has other valuable work. A supervisor that only forwards status adds little value. Normally allow only one supervisor layer.
 
-The coordinator chooses the work graph and remains responsible for final integration. Prefer coordinator-created workers with their IDs handed to a supervisor. This keeps task count and ownership visible. A supervisor may create workers only when its assignment explicitly delegates a concrete creation quota, allowed models, approved work units, and paths, and the current tool rules permit creation. It may not create supervisors or expand scope. No recursive worker factories.
+The coordinator chooses the work graph and remains responsible for final integration. Only the coordinator assigns workers. Give the supervisor the IDs of the workers it can review and the limits of its assignment. Route requests for additional workers or broader access back to the coordinator.
 
 Give the supervisor:
 
 - A bounded group outcome and acceptance rubric.
 - Actual worker IDs, types, hosts, model constraints, owned paths, and dependencies.
-- Authority to inspect artifacts and issue focused corrections within scope, plus retry and creation limits.
+- Authority to inspect artifacts and issue focused corrections within scope, plus retry limits.
 - Its own report location; it must not edit the coordinator ledger or shared integration files.
 - A requirement to return per-worker results, verified evidence, open failures, and suggested integration order.
 

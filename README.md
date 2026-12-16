@@ -30,7 +30,7 @@ Use fictional or approved examples for initial tests. Keep private inputs, gener
 - [discernment](planning-delegation-and-handoffs/discernment/SKILL.md) — Test assumptions and identify a better way to reach a goal.
 - [handoff](planning-delegation-and-handoffs/handoff/SKILL.md) — Preview and verify a full project copy to an explicit destination.
 - [luna-delegate](planning-delegation-and-handoffs/luna-delegate/SKILL.md) — Plan Luna-specific work and delegate it on hosts with compatible workers.
-- [orchestrator](planning-delegation-and-handoffs/orchestrator/SKILL.md) — Coordinate phased work by capability and verify the integrated result.
+- [orchestrator](planning-delegation-and-handoffs/orchestrator/SKILL.md) — Plan phased work, resume [local workflows](planning-delegation-and-handoffs/orchestrator/references/workflows.md) and independently review results. Orchestrator 2.0 includes a skill development example.
 - [recommend](planning-delegation-and-handoffs/recommend/SKILL.md) — Turn a software idea into a prompt for a builder.
 - [task-integrity](planning-delegation-and-handoffs/task-integrity/SKILL.md) — Track the original request, evidence and completion checks through handoffs.
 
