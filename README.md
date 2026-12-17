@@ -35,7 +35,7 @@ Use fictional or approved examples for initial tests. Keep private inputs, gener
 - [skill-discovery](planning-delegation-and-handoffs/skill-discovery/SKILL.md) — Identify recurring work worth turning into a skill and check for simpler alternatives.
 - [task-integrity](planning-delegation-and-handoffs/task-integrity/SKILL.md) — Track the original request, evidence and completion checks through handoffs.
 
-### Design, interfaces and documentation (14)
+### Design, interfaces and documentation (15)
 
 - [anatomy](design-interfaces-and-documentation/anatomy/SKILL.md) — Illustrate how an object fits together with an isometric SVG.
 - [animation-performance](design-interfaces-and-documentation/animation-performance/SKILL.md) — Diagnose stutter and dropped frames in web animation.
@@ -43,6 +43,7 @@ Use fictional or approved examples for initial tests. Keep private inputs, gener
 - [break-ui](design-interfaces-and-documentation/break-ui/SKILL.md) — Stress-test interfaces with awkward inputs and edge cases.
 - [create-design-md](design-interfaces-and-documentation/create-design-md/SKILL.md) — Document a product’s visual conventions in DESIGN.md and validate its structure.
 - [deck-prompt](design-interfaces-and-documentation/deck-prompt/SKILL.md) — Prepare a project-specific prompt for Deck Engine.
+- [game-polish](design-interfaces-and-documentation/game-polish/SKILL.md) — Translate how a game should look and feel into specific techniques and playtest checks.
 - [infographic](design-interfaces-and-documentation/infographic/SKILL.md) — Turn source material into an infographic or visual explainer.
 - [instrument-dashboard](design-interfaces-and-documentation/instrument-dashboard/SKILL.md) — Build interactive dashboards with instrument-style controls and displays.
 - [negative-space](design-interfaces-and-documentation/negative-space/SKILL.md) — Decide when open space or silence serves a composition.
