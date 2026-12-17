@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Polish"
+  short_description: "Turn game feel and visual goals into specific changes"
+  default_prompt: "Use $game-polish to make this game feel more believable while keeping its art style and controls."
