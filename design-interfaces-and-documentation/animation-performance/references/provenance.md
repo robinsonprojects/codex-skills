@@ -8,8 +8,10 @@ Adapted on 2026-11-17 from Emil Kowalski's [Skills for Designers and Engineers](
 
 ## Inspected source files
 
-- [skills/animation-performance/SKILL.md](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animation-performance/SKILL.md) (upstream blob SHA: `c7dd441dde8d597c877e851ed9f9601249351591`).
-- [skills/remove-animations/SKILL.md](https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/remove-animations/SKILL.md) (upstream blob SHA: `ccd6070c53575a9e96995de805eee9ad7d81bc58`).
+Each folder link identifies its SKILL.md at the pinned revision. The hashes below identify the exact files.
+
+- [animation-performance](https://github.com/emilkowalski/skills/tree/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animation-performance) (upstream blob SHA: `c7dd441dde8d597c877e851ed9f9601249351591`).
+- [remove-animations](https://github.com/emilkowalski/skills/tree/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/remove-animations) (upstream blob SHA: `ccd6070c53575a9e96995de805eee9ad7d81bc58`).
 
 ## Local adaptation
 

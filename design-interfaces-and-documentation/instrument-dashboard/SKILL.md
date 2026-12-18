@@ -50,6 +50,8 @@ Keep controls keyboard-accessible with visible focus. Provide readable text valu
 
 ## Verify and deliver
 
+Test the widest supported reading, including sign, precision and unit, at the narrowest supported width and with larger type. Cross a digit boundary during playback and compare the reading before and after reset. Keep the value and unit together and distinguish a missing reading from zero. For HTML readouts, the optional browser checks in `$authored-web-design` can help find clipping. Inspect canvas and SVG labels in the actual render.
+
 Check the important numerical and temporal invariants with meaningful fixtures: boundary values, missing inputs, warm-up, reset, and deterministic reconstruction. Test parameter changes and synchronization between the visualization, controls, and readings.
 
 Inspect the rendered result at representative screen sizes. Verify that visualizations are nonblank, framed correctly, readable, and responsive; controls work; and there are no unexplained readings or console errors. Distinguish calculated correctness from visually verified behavior.

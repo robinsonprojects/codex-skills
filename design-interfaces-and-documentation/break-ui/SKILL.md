@@ -28,6 +28,8 @@ Where a visible comparison helps, use an existing story, test route, or dev-only
 
 Check the relevant cases at the actual container width, a narrow supported layout, and a wider layout. Check zoom or larger text, relevant themes, and supported writing directions. Record the widths and environments actually inspected. Test reachable actions and full-value access as well as appearance.
 
+When layout changes at a breakpoint, hold the fixture constant and test the boundary and one CSS pixel to either side. For a container query, resize the container itself. Pair the first failing width with the nearest working one. If available, the browser checks in `$authored-web-design` can automate viewport comparisons on trusted static fixtures. Check visibility and keyboard access in the actual host.
+
 Look for:
 
 - Flex/grid content pushing actions outside the container; shrinking avatars or icons.

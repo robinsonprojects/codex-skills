@@ -18,6 +18,8 @@ Read [the diagnostic reference](references/diagnostics.md) for relevant causes a
 
 ## Trace and measure
 
+For CSS motion, use the motion checker in `$authored-web-design` when available to choose what to trace. Compare the same state in normal and reduced motion, including after dismissal. A loop count or long duration alone tells you neither the cost nor whether the movement is useful.
+
 List the moving element, properties, driver (CSS, WAAPI, library, or frame loop), trigger, and concurrent work. Expand `transition: all` and library shorthands into actual changed properties where possible. Separate suspected causes from observations confirmed by profiling.
 
 Use available performance tooling to reproduce the affected interaction under representative content and load. Record the environment, scenario, and relevant trace observations. At 60 Hz, a refresh interval is about 16.7 ms; at 120 Hz, about 8.3 ms. The application's available work budget can be smaller. Do not promise a fixed frame rate based on code inspection or a fast laptop.

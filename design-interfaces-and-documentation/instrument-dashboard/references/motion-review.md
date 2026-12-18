@@ -22,4 +22,4 @@ For data-backed labels and instruments, check long names, units, large/negative 
 
 Inspect initial, mid-transition, interrupted, and settled states. Measure suspected performance problems under representative sample volume and activity; code inspection alone cannot establish smoothness. Use `animation-performance` or `break-ui` for a focused pass when available. Report observed defects separately from timing preferences and list actual device/trace coverage.
 
-Adapted from Emil Kowalski's Choreograph, Mobile Native, and Break UI guidance. [Source and adaptation](aiforui-source.md); [MIT notice](../LICENSE.aiforui).
+Adapted from Emil Kowalski's Choreograph, Mobile Native, and Break UI guidance. [Source and adaptation](aiforui-source.md); [MIT notice](../LICENSE).

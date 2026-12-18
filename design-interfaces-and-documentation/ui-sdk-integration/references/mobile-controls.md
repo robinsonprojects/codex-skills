@@ -11,4 +11,4 @@ Read when adopting UI SDK for touch-facing popups, search/select controls, sheet
 
 For a broad data robustness pass, `break-ui` can help when available. Use existing fixtures/dev routes and prevent temporary selectors from entering production. For stutter during a transition or drag, investigate the actual driver and render work rather than switching libraries without evidence.
 
-Adapted from Emil Kowalski's Mobile Native and Break UI guidance. [Source and adaptation](aiforui-source.md); [MIT notice](../LICENSE.aiforui).
+Adapted from Emil Kowalski's Mobile Native and Break UI guidance. [Source and adaptation](aiforui-source.md); [MIT notice](../LICENSE).
