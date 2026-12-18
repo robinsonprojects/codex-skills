@@ -23,4 +23,6 @@ For a concert poster, try one version with a tightly spaced, oversized title and
 
 Check the actual render when available. Test narrow layouts and larger text on screens, output size and page breaks in print, and viewing distance for slides or signs. Check contrast, actual glyphs, and the fallback when they matter. Keep real text and semantic reading order where the format supports them. When only a brief or source file is available, describe proposed changes and name the proof still needed.
 
+For responsive web type, pair the same headline or label with its measured width, line breaks and loaded font at the last good width and the first failing one. If a late font swap changes the break, compare fallback metrics before changing the type scale. When available, use the local proofing reference in `$authored-web-design` for measurements. Stay within the type question.
+
 Fold the pass into the requested work. In a critique, name the specific element, the effect on the reader, and a change worth trying. Keep a setting when it serves the piece. For deeper study, font discovery, or technical proofing, use [Typography references](references/typographic-study.md).

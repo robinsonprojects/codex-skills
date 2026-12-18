@@ -124,6 +124,10 @@ Useful domain-native components:
 - `EstimateGuide`: labor blocks, minimums, material handling, when a quote may change
 - `SpecialistBoundary`: work that needs a licensed trade, permit, or larger contractor
 
+## Places open to visitors
+
+When a trip is the main task, group confirmed hours, location, access details, directions, and booking requirements where people plan the visit. Keep shopping or delivery clearly distinct from visiting. Match the precision of a map link to the known location. Show live opening status only when the location’s time zone, schedule, and exceptions support it.
+
 ## Ecommerce / Premium Consumer
 
 Prioritize:
@@ -132,7 +136,7 @@ Prioritize:
 - Materials, dimensions, use context
 - Reviews and policies
 - Shipping/returns clarity
-- Visual merchandising
+- Variant choices that keep the selected option, matching image when available, price, stock, and order summary in agreement. Identify missing views instead of presenting another variant as the selection.
 - Category-specific brand voice
 
 Watch for these problems; familiar patterns are acceptable when they serve the task:
@@ -146,10 +150,10 @@ Watch for these problems; familiar patterns are acceptable when they serve the t
 
 Prioritize:
 
-- Work first
-- Strong art direction
+- Work first, with a way to find a project by name as well as by image
+- A sequence that moves from the whole work to a detail that shows the creator’s contribution
 - Project context
-- Role and contribution clarity
+- Roles and credits kept with each work, including in mobile detail views
 - High-quality visuals
 - Selective expressive motion
 

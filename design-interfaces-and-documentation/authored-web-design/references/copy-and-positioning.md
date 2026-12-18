@@ -16,6 +16,10 @@ Good website copy should identify:
 - Clear proof
 - A clear next action
 
+Use approved writing samples to choose vocabulary, point of view, and rhythm. Keep the same terms when the tone becomes more direct for prices, booking, errors, and confirmations. Read adjacent headings together to catch repeated jokes or sentence patterns that obscure their meaning.
+
+Lead with what the visitor still needs to learn. A newcomer may need a recognizable problem, a comparison shopper a documented difference, and a returning customer a direct way to reorder.
+
 ## Vague Language To Challenge
 
 Avoid inflated abstractions unless the surrounding copy makes them precise:
@@ -64,7 +68,7 @@ Examples:
 - Keep supporting copy concise enough to scan; length follows the information needed, not a fixed word count.
 - Explain the primary mechanism or outcome.
 - Avoid repeating the headline in softer language.
-- Include one concrete proof or workflow detail when possible.
+- Include one concrete proof or workflow detail when possible. If a visual already shows the product, choose a fact it cannot show, such as a verified limit or what happens next.
 
 Bad:
 
@@ -76,9 +80,8 @@ Better:
 
 ## CTA Rules
 
-- Use one label per intent across the page.
-- Use consistent wording for the same action unless context needs a more specific accessible label.
-- Keep primary CTA labels short.
+- Use consistent wording for the same action, with more specific accessible labels where needed.
+- Keep labels concise. Read each in isolation to check the action and its target. If a retry targets only failed items, say which items will be retried.
 - Keep button labels legible without clipping; permit wrapping for zoom, translation, and narrow layouts.
 - Make the action honest: demo, call, audit, quote, download, start trial, view work.
 
@@ -91,9 +94,15 @@ Common intent mappings:
 - Local service quote: `Get estimate`
 - Consultant intake: `Start assessment`
 
+## Results and recovery
+
+State what changed, what remains uncertain and the smallest useful next step. If a request times out after submission, help the visitor check its status before suggesting a retry that could duplicate it.
+
+For scripted demos, label the example and check that the response answers the whole question. A request about shipping to a specific country needs more than a matching product name. If the demo cannot answer, keep the question editable and offer a supported example.
+
 ## Trust and Proof Claims
 
-Every trust claim should be supportable.
+Put evidence close to the claim it supports and material limits near the decision they affect. For example, state a verified pickup restriction beside the order action. Omit unsupported claims from new copy. Flag unsupported approved wording and missing terms for review.
 
 Prefer:
 
@@ -151,8 +160,9 @@ Pattern:
 
 Ask:
 
-- Could this sentence apply to any company?
-- Does it include domain-specific nouns?
+- Would a competitor only have to change the name to reuse the pitch? Look for a supported difference in how the work happens. Keep familiar navigation labels.
+- Do repeated facts such as prices, units, hours, and deadlines agree across the page, forms, and footer? Resolve discrepancies against the authoritative source or flag them for confirmation. Never guess which approved version is current.
 - Would a skeptical buyer know what happens next?
-- Is every proof claim grounded?
+- Is each claim grounded? Check whether the evidence supports any stated cause. A change after filtering alone cannot establish why it happened.
+- Can a copied summary stand alone with its dates, scope, terms and next step?
 - Is any phrase present only because it sounds modern?

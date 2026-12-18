@@ -17,5 +17,8 @@ Compare real examples in the same medium and look for a principle worth testing 
 
 ## Proofing details
 
+- For fluid type, derive the small and large sizes from two working compositions. Check a middle width and enlarged text. A line breaking at a different word can be fine. A clipped accent, detached unit or inaccessible action needs a fix. Test the same string again after one change.
+- For a font comparison, match apparent size first. Compare lowercase height and stroke weight, then inspect punctuation and numerals at the final output size. If a PDF or slide changes machines, reopen the exported artifact and check that the intended face and line endings survived.
+
 - Compare the actual styles and scripts you need, including accents, symbols, and figures. Check italics, weight range, and any optical sizes. Tabular figures can help when the task is to compare values down a column. Before shipping a new font, verify that its license covers the planned use and that the target app or file format can render or embed it. [Google Fonts FAQ](https://fonts.google.com/faq)
 - On the web, check text and controls at narrow widths, with zoom, with fallback fonts, and with longer real or translated strings. WCAG 2.2’s Text Spacing criterion tests whether the layout survives reader overrides. It is a separate check from choosing default spacing. Use the applicable criteria when assessing conformance. [W3C on Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) · [Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) · [Contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)

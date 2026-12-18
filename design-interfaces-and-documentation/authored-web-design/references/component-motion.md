@@ -28,4 +28,4 @@ For observed stutter, distinguish actual traces from code-level suspicions. The 
 
 Report defects separately from design judgment. Rank task failure and exclusion ahead of polish, and do not claim accessibility conformance or measured smoothness from an aesthetic review.
 
-Adapted from Emil Kowalski's Design Engineering, Choreograph, and Remove Animations guidance. [Source and adaptation](aiforui-source.md); [MIT notice](../LICENSE.aiforui).
+Adapted from Emil Kowalski's Design Engineering, Choreograph, and Remove Animations guidance. [Source and adaptation](aiforui-source.md); [MIT notice](../LICENSES.md).

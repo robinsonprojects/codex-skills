@@ -23,4 +23,4 @@ Inspect narrow and intermediate layouts, zoom/large text, visible focus, touch-t
 
 Browser details: [viewport metadata](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport), [viewport units](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length), and [touch-action](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/touch-action). Check current support for the project's target browsers before relying on a declaration.
 
-Adapted from Emil Kowalski's Mobile Native guidance. [Source and adaptation](aiforui-source.md); [MIT notice](../LICENSE.aiforui).
+Adapted from Emil Kowalski's Mobile Native guidance. [Source and adaptation](aiforui-source.md); [MIT notice](../LICENSES.md).
